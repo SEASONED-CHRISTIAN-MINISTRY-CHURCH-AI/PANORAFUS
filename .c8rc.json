@@ -1,0 +1,7 @@
+{
+  "reporter": ["cobertura", "text"],
+  "report-dir": "coverage",
+  "include": ["src/**/*.js"],
+  "exclude": ["test/**"],
+  "all": true
+}
